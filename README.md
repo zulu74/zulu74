@@ -26,10 +26,9 @@ Python · AWS · Azure · Terraform · GitHub Actions · Flask · Linux · Nginx
 
 ## Also
 
-SentinelIT NextGen is my own security-platform project at
-[sentinelitnextgen.co.za](https://sentinelitnextgen.co.za). It is a solo engineering
-project, not a commercial product.
+SentinelIT NextGen is my own security-platform project (its website is currently
+offline). It is a solo engineering project, not a commercial product.
 
 Microsoft Learn transcript: [learn.microsoft.com](https://learn.microsoft.com/en-us/users/jameszulu-0306/transcript/d9ke6cg2wqr051y)
 
-Open to cloud security and DevSecOps roles. Email: jameszulu@sentinelitnextgen.co.za
+Open to cloud security and DevSecOps roles. Email: jameszulu1574@gmail.com · Business: zuluzuluinvestments@gmail.com
