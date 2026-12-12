@@ -8,7 +8,7 @@ systems end to end, then write down what I tested and what I did not.
 | Project | What it demonstrates |
 |---|---|
 | [**secure-ingest-vault**](https://github.com/zulu74/secure-ingest-vault) | Post-quantum hybrid encryption (X25519 + ML-KEM), sessions with step-up auth, WebAuthn passkeys. 186 tests, ~97% coverage, decision records |
-| [**sentinelit-nextgen-security**](https://github.com/zulu74/sentinelit-nextgen-security) | Risk-based vulnerability triage (CISA KEV + EPSS + CVSS), plus design docs for a SIEM and SOC platform |
+| [**sentinelit-nextgen-security**](https://github.com/zulu74/sentinelit-nextgen-security) | Risk-based vulnerability triage (CISA KEV + EPSS + CVSS), plus design docs for a SIEM and SOC platform. [**Live report**](https://zulu74.github.io/sentinelit-nextgen-security/) |
 | [**secure-cloud-landing-zone**](https://github.com/zulu74/secure-cloud-landing-zone) | Hardened AWS landing zone with policy checks in CI |
 | [**breach-replay-aws**](https://github.com/zulu74/breach-replay-aws) | Replaying cloud-breach scenarios to test detection |
 | [**nexus-workspace**](https://github.com/zulu74/nexus-workspace) | Microservice workspace with tests and CI |
